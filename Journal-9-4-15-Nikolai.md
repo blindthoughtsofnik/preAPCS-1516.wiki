@@ -1,0 +1,3 @@
+
+
+    Given what we have discussed about the steps of problem solving- what do you predict are the expectations regarding problem solving and writing programs in this class? Why?  - I would imagine that the expectations of problem solving and writing programs is that we focus on our own ability to distinguish solutions to any problems we have, rather than to rely on the help of others. Through our own brainstorming, we should be able to gather some type of solution to any occurrences we may come across, and be able to implicate them toward our problem.
