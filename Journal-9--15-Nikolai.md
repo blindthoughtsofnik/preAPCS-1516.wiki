@@ -1,1 +1,0 @@
-I might make algorithmic art that creates a visualization of characteristics about myself.
